@@ -1,0 +1,35 @@
+from kin import story, BAR
+import pathlib
+ME=lambda n: pathlib.Path(f"/home/claude/me/{n}.png").resolve().as_uri()
+def big(t,size=230,anim="slam",extra=""): return f'<div class="w" style="font-size:{size}px;animation:{anim} .5s @D both;{extra}">{t}</div>'
+def top(inner): return f'<div style="position:absolute;top:360px;left:0;right:0;padding:0 70px">{inner}</div>'
+def pic(n,h=640,side="right",d=".25s"): return f'<img src="{ME(n)}" style="position:absolute;bottom:0;{side}:40px;height:{h}px;animation:rise .5s calc(@D + {d}) both">'
+def pic_edge(n,h=680): return f'<img src="{ME(n)}" style="position:absolute;bottom:0;right:0;height:{h}px;animation:rise .5s calc(@D + .25s) both">'
+def badge(t,c): return f'<div style="display:inline-block;font-size:30px;font-weight:800;margin-top:44px;padding:10px 22px;border:2px solid {c};border-radius:12px;color:{c};animation:rise .5s calc(@D + .6s) both">{t}</div>'
+def line(t,d,size=78): return f'<div class="w" style="font-size:{size}px;margin:16px 0;animation:rise .45s calc(@D + {d}s) both">{t}</div>'
+S1=[("#E63946","#fff",big("۱۰ سال",260)),
+    ("#111","#fff",big('برند <span class="hl" style="--hl:#E63946">ساختی</span>',150,"rise")),
+    ("#FFD23F","#111",big("میلیاردها<br>خرج تبلیغات 💸",130,"rise")),
+    ("#F4F1EA","#111",top(big("ارزشش توی<br>ترازنامه؟ 🤔",130))+pic_edge("me_suit_thinking_chin",700)),
+    ("#1D3557","#fff",big("حدس بزن 🎯",190)),
+    ("#E63946","#fff",top(big("جواب در<br>استوری بعد 👉",130,"rise"))+pic("me_arms_crossed_serious",660,"left"))]
+S2=[("#1C6DD0","#fff",big('برندی که<br><span class="hl" style="--hl:#0d2140">خودت</span> ساختی',140)),
+    ("#F4F1EA","#0d2140",big("توی ترازنامه<br>چقدره؟",150,"rise")),
+    ("#0d2140","#fff",line("الف) ارزش بازارش",.05)+line("ب) جمع هزینه‌ی تبلیغات",.35)+line("ج) هیچی!",.65)),
+    ("#111","#FFD23F",big("جواب… 🥁",190,"rise")),
+    ("#FFD23F","#111",f'<div style="animation:shake .35s calc(@D + .45s) 2 both">{big("ج) صفر! 😱",190)}</div>'+badge("✅ مصوب · IAS 38 بند ۶۳","#0d2140")),
+    ("#1C6DD0","#fff",big("برند، سرعنوان و<br>فهرست مشتریانِ<br>«ساخت داخل»<br>دارایی نیستن",88,"rise"))]
+S3=[("#1D3557","#fff",big("حالا…",220,"rise")),
+    ("#F4F1EA","#1D3557",big('یه شرکت <span class="hl" style="--hl:#A8DADC">دیگه</span>',150)),
+    ("#457B9D","#fff",big("همون برند رو<br>می‌خره 🛒",140,"rise")),
+    ("#111","#fff",big("ثبت میشه:",170)),
+    ("#FFD23F","#111",f'<div style="animation:shake .35s calc(@D + .5s) 1 both">{big("۴۰<br>میلیارد 💰",200)}</div>'),
+    ("#1D3557","#fff",big("برند خریداری‌شده<br>به ارزش منصفانه",100,"rise")+badge("✅ مصوب · IFRS 3 · مثال فرضی","#A8DADC"))]
+S4=[("#111","#FFD23F",big("📌 یادت بمونه",140)),
+    ("#E63946","#fff",big("بسازی ← صفر",150,"rise")),
+    ("#FFD23F","#111",big("بخری ← ثبت",150,"rise")),
+    ("#6b4bd1","#fff",big("ولی شاید<br>عوض بشه!",150)+badge("⏳ بازنگری IAS 38 · IASB نوامبر ۲۰۲۶","#fff")),
+    ("#F4F1EA","#111",top(big("برند ساخت خودت<br>باید توی<br>ترازنامه بیاد؟",110,"rise"))+pic("me_selfie_smile",640,"left")),
+    ("#111","#fff",big("✅ آره<br>❌ نه",170)+line("ریپلای کن 💬",.6,70))]
+for n,sc in (("f1",S1),("f2",S2),("f3",S3),("f4",S4)):
+    t=story(sc,f"{n}.html"); open(f"{n}.sec","w").write(f"{t:.2f}")
