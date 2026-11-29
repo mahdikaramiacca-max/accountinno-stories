@@ -30,7 +30,7 @@ S4=[("#111","#FFD23F",big("📌 یادت بمونه",140)),
     ("#E63946","#fff",big("بسازی ← صفر",150,"rise")),
     ("#FFD23F","#111",big("بخری ← ثبت",150,"rise")),
     ("#6b4bd1","#fff",big("ولی شاید<br>عوض بشه!",150)+badge("⏳ بازنگری IAS 38 · IASB نوامبر ۲۰۲۶","#fff")),
-    ("#F4F1EA","#111",says("🎙️ نظر مهدی اینه که…","#6b4bd1","#fff")+"<br>"+big("ترازنامه‌ی بدون برند<br>نصف داستانه 📖",96,"rise","animation-delay:calc(@D + .3s)")+line("حداقل توی یادداشت‌ها افشا بشه",.8,52)+badge("💬 دیدگاه کارشناسی","#6b4bd1")),
-    ("#111","#fff",top(big("با مهدی<br>موافقی؟ 🤝",150))+'<div style="position:absolute;top:900px;left:0;right:0">'+line("✅ آره   ❌ نه",.5,90)+line("ریپلای کن 💬",.8,64)+"</div>"+pic("q_four_purple",520,"left",".9s"))]
+    ("#F4F1EA","#111",says()+"<br>"+big("IASB دو کار<br>رو شروع کرده:",96,"rise","animation-delay:calc(@D + .3s)")+line("📝 بهبود افشای نامشهودها",.8,58)+line("🔍 بازنگری هدفمند «شناخت»",1.1,58)+badge("📚 منبع: IASB · تصمیمات نوامبر ۲۰۲۶","#6b4bd1")),
+    ("#111","#fff",top(says("🎙️ مهدی می‌پرسه:","#FFD23F","#111")+"<br>"+big("برند ساخت خودت<br>باید توی ترازنامه بیاد؟",84,"rise","animation-delay:calc(@D + .3s)"))+'<div style="position:absolute;top:980px;left:0;right:0">'+line("✅ آره   ❌ نه",.7,90)+line("ریپلای کن 💬",1.0,64)+"</div>"+pic("q_four_purple",480,"left","1.1s"))]
 for n,sc in (("f1",S1),("f2",S2),("f3",S3),("f4",S4)):
     t=story(sc,f"{n}.html"); open(f"{n}.sec","w").write(f"{t:.2f}")
