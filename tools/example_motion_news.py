@@ -20,7 +20,7 @@ S[1]=(8,f"""<body style="background:#141414;color:#fff">{C}{prog(1,'#D7263D')}
 <div class="pad" style="top:300px;text-align:center">
   <div class="a" style="font-size:46px;font-weight:900;color:#ff4d5e;animation:up .3s 0ms both, siren .5s 300ms 6">🚨 خبر داغ</div>
   <div class="a np" style="margin-top:34px;text-align:right;animation:press .45s 250ms both">
-    <div class="mast" style="text-align:center">THE ACCOUNTING DAILY</div>
+    <div class="mast" style="text-align:center;font-family:Vazirmatn">📰 خلاصه‌ی خبر · منبع: <span class="ltr">Accounting Today</span></div>
     <div style="font-size:50px;font-weight:900;line-height:1.45;margin-top:20px">دیلویت استرالیا به‌خاطر خطای هوش مصنوعی، ۳ ماه از کار با دولت ایالت استرالیای غربی تعلیق شد</div>
   </div>
   <div class="a h" style="font-size:54px;margin-top:56px;line-height:1.4;animation:up .45s 1300ms both">۲۶۰ میلیون دلار اشتباه…<br>توی یه <span style="background:#FFD23F;color:#141414;padding:0 16px;border-radius:12px">جمع ساده!</span> 😳</div>
