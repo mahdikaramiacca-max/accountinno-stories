@@ -43,15 +43,16 @@ S[2]=(8,f"""<body style="background:#EAF7EC;color:#0f2a14">{C}{prog(2,'#2E9E4F')
 </div>
 {FOOT}</body>""")
 S[3]=(8,f"""<body style="background:#F0EDFF;color:#1d1240">{C}{prog(3,'#6b4bd1')}
-<div class="pad" style="top:360px;text-align:center">
-  <div class="a h" style="font-size:56px;line-height:1.4;animation:up .4s 0ms both">حالا تو بگو 👀<br>هوش مصنوعی برای تو…</div>
-  <div style="margin-top:44px">
-    <div class="a t" style="background:#2E9E4F;animation:tile .35s 300ms both">🤝<span>همکارمه</span></div><div class="a t" style="background:#E08A00;animation:tile .35s 500ms both">🤨<span>بهش شک دارم</span></div><div class="a t" style="background:#D7263D;animation:tile .35s 700ms both">😱<span>جامو می‌گیره!</span></div>
+<div class="pad" style="top:340px;text-align:center">
+  <div class="a" style="font-size:40px;font-weight:800;color:#6b4bd1;animation:up .4s 0ms both">📝 نوبت شماست!</div>
+  <div class="a h" style="font-size:58px;line-height:1.4;margin-top:16px;animation:up .4s 150ms both">از کیفیت محتوای پیج<br>راضی هستید؟</div>
+  <div style="margin-top:40px">
+    <div class="a t" style="background:#2E9E4F;animation:tile .35s 400ms both">😍<span>عالیه</span></div><div class="a t" style="background:#1C8FC4;animation:tile .35s 600ms both">🙂<span>خوبه</span></div><div class="a t" style="background:#E08A00;animation:tile .35s 800ms both">🤔<span>بهتر میشه</span></div>
   </div>
-  <div class="a" style="font-size:42px;font-weight:800;margin-top:44px;animation:pop .4s 1100ms both">ایموجیش رو ریپلای کن 💬</div>
-  <div class="a" style="font-size:30px;color:#6b5fa0;margin-top:18px;animation:up .4s 1800ms both">(نگران نباش، من حتی نمی‌دونم<br>ناهار کجا بریم 🍕)</div>
+  <div class="a" style="font-size:40px;font-weight:800;margin-top:40px;line-height:1.5;animation:pop .4s 1200ms both">ریپلای کنید 💬<br><span style="font-size:34px;font-weight:600">چه موضوعی دوست دارید بیشتر ببینید؟</span></div>
+  <div class="a" style="font-size:30px;color:#6b5fa0;margin-top:20px;animation:up .4s 1900ms both">(قول می‌دم با انتقاد ناراحت نشم… شاید یه کم 🥲)</div>
 </div>
-<div class="illw a" style="animation:up .6s 2200ms both"><img src="{img('q_crowd_blue')}" style="width:420px"></div>
+<div class="illw a" style="animation:up .6s 2300ms both"><img src="{img('q_crowd_blue')}" style="width:400px"></div>
 {FOOT}</body>""")
 for k,(s,h) in S.items(): (D/f'c{k}.html').write_text(h); (D/f'c{k}.sec').write_text(str(s))
 print('ok')
