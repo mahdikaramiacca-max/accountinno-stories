@@ -15,7 +15,7 @@ S={}
 S[1]=(8,f"""<body style="background:#101826;color:#fff">{C}<div class="badge ok a" style="animation:pop .4s 100ms both;color:#5be3a0;background:rgba(91,227,160,.12)">✅ مصوب · اجباری از ۱ ژانویه ۲۰۲۷</div>{prog(1,'#5be3a0')}
 <div class="pad" style="top:390px;text-align:center">
   <div class="a" style="font-size:44px;font-weight:800;color:#FFD23F;animation:up .3s 0ms both">⏳ شمارش معکوس</div>
-  <div class="a" style="font-size:250px;font-weight:900;line-height:1.1;margin-top:10px;animation:pop .3s 100ms both"><span data-from="365" data-to="29" data-start="0.15" data-dur="1.3">29</span></div>
+  <div class="a" style="font-size:250px;font-weight:900;line-height:1.1;margin-top:10px;animation:pop .3s 100ms both"><span data-from="365" data-to="29" data-start="150" data-dur="1300">29</span></div>
   <div class="a" style="font-size:50px;font-weight:800;animation:up .3s 300ms both">روز تا اجرای <span class="ltr" style="color:#5be3a0">IFRS 18</span></div>
   <div class="a h" style="font-size:52px;line-height:1.45;margin-top:50px;animation:up .4s 1500ms both">صورت سود و زیانی که می‌شناختی<br>داره عوض میشه! 😱</div>
   <div class="a" style="font-size:38px;margin-top:30px;animation:slam .45s 2300ms both"><span class="ltr">IAS 1</span> بازنشسته میشه <span style="display:inline-block;animation:wob .5s 2800ms 4">👴🎉</span></div>
