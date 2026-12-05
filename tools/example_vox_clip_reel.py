@@ -1,5 +1,5 @@
 import pathlib, json, re
-exec(open('/home/claude/stories/reel20c/head.py').read().replace("reel20c'","issa'").replace('T=56.0','T=61.0'))
+exec(open('/home/claude/stories/reel20c/head.py').read().replace("reel20c'","issa'").replace('T=56.0','T=58.5'))
 TM=json.load(open('/home/claude/stories/issa/voice/times.json'))
 INK='#141414'; PAPER='#F4EFE4'; RED='#E5383B'; GRN='#1E9E62'
 css=css.replace(f"background:{NV};font-family:V","background:transparent;font-family:V")
