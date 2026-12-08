@@ -3,7 +3,7 @@ D=pathlib.Path('/home/claude/stories/var2')
 F='file:///home/claude/stories/fonts/package/fonts/ttf/Vazirmatn-'
 A='file:///home/claude/stories/assets3d/'
 fa=lambda n: str(n).translate(str.maketrans("0123456789","۰۱۲۳۴۵۶۷۸۹"))
-N=3
+N=4
 CSS=f"""<style>
 @font-face{{font-family:V;src:url({F}Black.ttf);font-weight:900}}
 @font-face{{font-family:V;src:url({F}ExtraBold.ttf);font-weight:800}}
@@ -20,7 +20,7 @@ body{{background-color:#F4EFE4;background-image:linear-gradient(#cfdbe3 2px,tran
 .k{{background:#141414;color:#fff}} .y{{background:#FFD21F}}
 .stamp{{display:inline-block;border:8px solid #E5383B;color:#E5383B;border-radius:14px;padding:4px 24px;font-weight:900;background:rgba(255,255,255,.88)}}
 .c{{position:absolute;left:0;right:0;text-align:center}}
-.e3{{position:absolute;filter:drop-shadow(0 16px 18px rgba(0,0,0,.25))}}
+.e3{{position:absolute;z-index:5;filter:drop-shadow(0 16px 18px rgba(0,0,0,.25))}}
 .prog{{position:absolute;top:60px;left:40px;right:40px;display:flex;gap:10px}} .prog i{{flex:1;height:8px;border-radius:4px}}
 .foot{{position:absolute;bottom:90px;left:80px;right:80px;display:flex;justify-content:space-between;font-size:26px;color:#777;font-weight:700}}
 @keyframes drop{{0%{{opacity:0;transform:translateY(-140px) rotate(var(--r,0deg)) scale(1.15)}}60%{{opacity:1}}100%{{opacity:1;transform:rotate(var(--r,0deg))}}}}
@@ -48,28 +48,41 @@ S[1]=page(1,f'''
 <div class="c" style="top:1320px"><span class="strip" style="font-size:44px;--r:-1deg;{an('slideInL',1.7)}">🅰️ قیمت گرون شد &nbsp;یا&nbsp; 🅱️ بیشتر مصرف کردیم</span></div>
 <div class="c" style="top:1470px"><span class="strip" style="font-size:30px;font-weight:800;color:#6b4bd1;--r:1deg;{an('pop',3.0,.35)}">✅ جواب کوییز دیروز: {fa(3)} میلیون (ماهی {fa(1)} × {fa(3)} ماه)</span></div>
 ''','CMA · Variance')
-s5=4.6
-def bar(label,val,base,col,d,txt):
-    return f'<div style="flex:1;position:relative;height:640px"><div style="position:absolute;left:14px;right:14px;bottom:{base*s5}px;height:{val*s5}px;background:{col};transform-origin:bottom;animation:grow .45s {int(d*1000)}ms cubic-bezier(.2,.9,.25,1.05) both;box-shadow:0 8px 14px rgba(0,0,0,.15)"></div><div style="position:absolute;left:0;right:0;bottom:{(base+val)*s5+12}px;text-align:center;font-size:42px;font-weight:900;{an("pop",d+.35,.3)}">{txt}</div><div style="position:absolute;left:0;right:0;bottom:-60px;text-align:center;font-size:30px;font-weight:800">{label}</div></div>'
-S[2]=page(2,f'''
-<style>@keyframes grow{{from{{transform:scaleY(0)}}to{{transform:scaleY(1)}}}}</style>
+def pair(lab1,v1,t1,lab2,v2,t2,vmax,col,d):
+    sc=560/vmax
+    def b(lab,v,t,c,dd,extra=''):
+        return f'<div style="flex:1;position:relative;height:600px"><div style="position:absolute;left:40px;right:40px;bottom:0;height:{v*sc}px;background:{c};transform-origin:bottom;animation:grow .5s {int(dd*1000)}ms cubic-bezier(.2,.9,.25,1.05) both;box-shadow:0 8px 14px rgba(0,0,0,.15)">{extra}</div><div style="position:absolute;left:0;right:0;bottom:{v*sc+12}px;text-align:center;font-size:44px;font-weight:900;{an("pop",dd+.4,.3)}">{t}</div><div style="position:absolute;left:0;right:0;bottom:-62px;text-align:center;font-size:32px;font-weight:800">{lab}</div></div>'
+    gap=(v2-v1)*sc
+    ex=f'<div style="position:absolute;left:0;right:0;top:0;height:{gap}px;background:repeating-linear-gradient(45deg,{col} 0 12px,rgba(255,255,255,.35) 12px 20px);{an("pop",d+1.2,.3)}"></div>'
+    return f'<div style="position:absolute;left:50px;right:50px;top:70px;display:flex;direction:rtl">{b(lab1,v1,t1,"#9aa3ad",d)}{b(lab2,v2,t2,"#141414",d+.5,ex)}</div><div style="position:absolute;left:50px;right:50px;top:670px;height:3px;background:#141414"></div>'
+CH='<style>@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}</style>'
+S[2]=page(2,f'''{CH}
 <div style="position:absolute;top:130px;right:60px"><span class="strip" style="font-size:28px;--r:2deg;{an('pop',0,.3)}">📘 آموزشی · مثال فرضی</span></div>
-<div class="c" style="top:230px"><span class="strip k" style="font-size:56px;--r:-1.5deg;{an('pop',0,.3)}">۳۰ میلیون از کجا اومد؟</span></div>
-<div class="paper" style="top:390px;left:70px;right:70px;height:900px;--r:1deg;{an('drop',.15,.4)}"><div class="tape" style="top:-24px;right:90px;transform:rotate(4deg)"></div><div class="tape" style="top:-24px;left:90px;transform:rotate(-5deg)"></div>
- <div style="position:absolute;left:40px;right:40px;top:60px;display:flex;direction:rtl">
-  {bar('بودجه',100,0,'#9aa3ad',.5,fa(100))}
-  {bar('💰 قیمت',26,100,'#E5383B',1.2,'<span class="ltr">+'+fa(26)+'</span>')}
-  {bar('📦 مقدار',4,126,'#E08A00',2.0,'<span class="ltr">+'+fa(4)+'</span>')}
-  {bar('واقعی',130,0,'#141414',2.7,fa(130))}
- </div>
- <div style="position:absolute;left:40px;right:40px;top:700px;height:3px;background:#141414"></div>
- <div style="position:absolute;left:0;right:0;bottom:24px;text-align:center;font-size:26px;color:#666;font-weight:700">ارقام به میلیون تومن</div>
+<div class="c" style="top:230px"><span class="strip k" style="font-size:60px;--r:-1.5deg;{an('pop',0,.3)}">💰 انحراف قیمت</span></div>
+<div class="paper" style="top:400px;left:70px;right:70px;height:820px;--r:1deg;{an('drop',.1,.4)}"><div class="tape" style="top:-24px;right:90px;transform:rotate(4deg)"></div>
+ {pair('قیمت بودجه',100,fa(100),'قیمت واقعی',125,fa(125),125,'#E5383B',.5)}
+ <div style="position:absolute;left:0;right:0;bottom:28px;text-align:center;font-size:28px;color:#666;font-weight:700">هزار تومن برای هر کیلو</div>
 </div>
-{e3('money_with_wings',740,380,170,1.5,-12)}
-<div class="c" style="top:1370px"><span class="stamp" style="font-size:62px;animation:stampIn .4s 3300ms both">مقصر اصلی: قیمت!</span></div>
-<div class="c" style="top:1530px"><span class="strip y" style="font-size:40px;--r:1deg;{an('slideIn',4.2)}">واحد خرید 😅 &nbsp;|&nbsp; واحد تولید 😇</span></div>
+{e3('money_with_wings',830,1210,170,2.7,-12)}
+<div class="paper" style="top:1290px;left:110px;right:110px;text-align:center;--r:-2deg;{an('drop',2.4,.45)}">
+ <div style="font-size:38px;font-weight:800">هر کیلو <b style="color:#E5383B">{fa(25)} هزار</b> گرون‌تر × {fa('1,040')} کیلو</div>
+ <div style="font-size:84px;font-weight:900;color:#E5383B;line-height:1.3">= {fa(26)} میلیون</div></div>
+<div class="c" style="top:1570px"><span class="strip y" style="font-size:40px;--r:1deg;{an('slideIn',3.6)}">واحد خرید، بیا توضیح بده 😅</span></div>
 ''','CMA · Variance')
-S[3]=page(3,f'''
+S[3]=page(3,f'''{CH}
+<div style="position:absolute;top:130px;right:60px"><span class="strip" style="font-size:28px;--r:2deg;{an('pop',0,.3)}">📘 آموزشی · مثال فرضی</span></div>
+<div class="c" style="top:230px"><span class="strip k" style="font-size:60px;--r:1.5deg;{an('pop',0,.3)}">📦 انحراف مقدار</span></div>
+<div class="paper" style="top:400px;left:70px;right:70px;height:820px;--r:-1deg;{an('drop',.1,.4)}"><div class="tape" style="top:-24px;left:90px;transform:rotate(-5deg)"></div>
+ {pair('مقدار بودجه',1000,fa('1,000'),'مقدار واقعی',1040,fa('1,040'),1040,'#E08A00',.5)}
+ <div style="position:absolute;left:0;right:0;bottom:28px;text-align:center;font-size:28px;color:#666;font-weight:700">کیلو</div>
+</div>
+{e3('package',60,1210,170,2.7,10)}
+<div class="paper" style="top:1290px;left:110px;right:110px;text-align:center;--r:2deg;{an('drop',2.4,.45)}">
+ <div style="font-size:38px;font-weight:800"><b style="color:#E08A00">{fa(40)} کیلو</b> بیشتر × {fa(100)} هزار (قیمت بودجه)</div>
+ <div style="font-size:84px;font-weight:900;color:#E08A00;line-height:1.3">= {fa(4)} میلیون</div></div>
+<div class="c" style="top:1560px"><span class="stamp" style="font-size:54px;animation:stampIn .4s 3600ms both">مقصر اصلی: قیمت! ({fa(26)} از {fa(30)})</span></div>
+''','CMA · Variance')
+S[4]=page(4,f'''
 <div class="c" style="top:150px"><span class="strip k" style="font-size:54px;--r:-2deg;{an('pop',0,.3)}">اسکرین‌شات بگیر</span></div>
 {e3('pushpin',150,135,120,.2,-15)}
 <div class="paper" style="top:310px;left:80px;right:80px;--r:1deg;{an('drop',.1,.4)}"><div class="tape" style="top:-24px;left:90px;transform:rotate(-6deg)"></div><div class="tape" style="top:-24px;right:90px;transform:rotate(5deg)"></div>
