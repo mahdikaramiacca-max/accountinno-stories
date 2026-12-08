@@ -48,16 +48,26 @@ S[1]=page(1,f'''
 <div class="c" style="top:1320px"><span class="strip" style="font-size:44px;--r:-1deg;{an('slideInL',1.7)}">🅰️ قیمت گرون شد &nbsp;یا&nbsp; 🅱️ بیشتر مصرف کردیم</span></div>
 <div class="c" style="top:1470px"><span class="strip" style="font-size:30px;font-weight:800;color:#6b4bd1;--r:1deg;{an('pop',3.0,.35)}">✅ جواب کوییز دیروز: {fa(3)} میلیون (ماهی {fa(1)} × {fa(3)} ماه)</span></div>
 ''','CMA · Variance')
+s5=4.6
+def bar(label,val,base,col,d,txt):
+    return f'<div style="flex:1;position:relative;height:640px"><div style="position:absolute;left:14px;right:14px;bottom:{base*s5}px;height:{val*s5}px;background:{col};transform-origin:bottom;animation:grow .45s {int(d*1000)}ms cubic-bezier(.2,.9,.25,1.05) both;box-shadow:0 8px 14px rgba(0,0,0,.15)"></div><div style="position:absolute;left:0;right:0;bottom:{(base+val)*s5+12}px;text-align:center;font-size:42px;font-weight:900;{an("pop",d+.35,.3)}">{txt}</div><div style="position:absolute;left:0;right:0;bottom:-60px;text-align:center;font-size:30px;font-weight:800">{label}</div></div>'
 S[2]=page(2,f'''
+<style>@keyframes grow{{from{{transform:scaleY(0)}}to{{transform:scaleY(1)}}}}</style>
 <div style="position:absolute;top:130px;right:60px"><span class="strip" style="font-size:28px;--r:2deg;{an('pop',0,.3)}">📘 آموزشی · مثال فرضی</span></div>
-<div class="paper" style="top:240px;left:90px;right:90px;--r:-1.5deg;{an('drop',0,.4)}"><div class="tape" style="top:-24px;right:80px;transform:rotate(4deg)"></div>
- <div style="font-size:34px;font-weight:700;line-height:1.9">📋 بودجه: <b>{fa('1,000')}</b> کیلو × <b>{fa(100)}</b> هزار = <b>{fa(100)}</b> میلیون<br>🧾 واقعی: <b>{fa('1,040')}</b> کیلو × <b>{fa(125)}</b> هزار = <b style="color:#E5383B">{fa(130)}</b> میلیون</div></div>
-<div class="paper" style="top:560px;right:90px;width:560px;--r:2.5deg;{an('drop',.8,.45)}"><div style="font-size:44px;font-weight:900;color:#E5383B">انحراف قیمت</div><div style="font-size:110px;font-weight:900;line-height:1.1">{fa(26)} <span style="font-size:44px">میلیون</span></div><div style="font-size:28px;color:#555;font-weight:700">({fa(125)} − {fa(100)}) × {fa('1,040')}</div></div>
-{e3('money_with_wings',90,600,220,1.1,-12)}
-<div class="paper" style="top:960px;left:90px;width:520px;--r:-3deg;{an('drop',1.8,.45)}"><div style="font-size:44px;font-weight:900;color:#E08A00">انحراف مقدار</div><div style="font-size:110px;font-weight:900;line-height:1.1">{fa(4)} <span style="font-size:44px">میلیون</span></div><div style="font-size:28px;color:#555;font-weight:700">({fa('1,040')} − {fa('1,000')}) × {fa(100)} هزار</div></div>
-{e3('package',680,990,200,2.1,10,'left')}
-<div class="c" style="top:1340px"><span class="stamp" style="font-size:62px;animation:stampIn .4s 2900ms both">مقصر اصلی: قیمت!</span></div>
-<div class="c" style="top:1500px"><span class="strip y" style="font-size:40px;--r:1deg;{an('slideIn',3.8)}">واحد خرید 😅 &nbsp;|&nbsp; واحد تولید 😇</span></div>
+<div class="c" style="top:230px"><span class="strip k" style="font-size:56px;--r:-1.5deg;{an('pop',0,.3)}">۳۰ میلیون از کجا اومد؟</span></div>
+<div class="paper" style="top:390px;left:70px;right:70px;height:900px;--r:1deg;{an('drop',.15,.4)}"><div class="tape" style="top:-24px;right:90px;transform:rotate(4deg)"></div><div class="tape" style="top:-24px;left:90px;transform:rotate(-5deg)"></div>
+ <div style="position:absolute;left:40px;right:40px;top:60px;display:flex;direction:rtl">
+  {bar('بودجه',100,0,'#9aa3ad',.5,fa(100))}
+  {bar('💰 قیمت',26,100,'#E5383B',1.2,'<span class="ltr">+'+fa(26)+'</span>')}
+  {bar('📦 مقدار',4,126,'#E08A00',2.0,'<span class="ltr">+'+fa(4)+'</span>')}
+  {bar('واقعی',130,0,'#141414',2.7,fa(130))}
+ </div>
+ <div style="position:absolute;left:40px;right:40px;top:700px;height:3px;background:#141414"></div>
+ <div style="position:absolute;left:0;right:0;bottom:24px;text-align:center;font-size:26px;color:#666;font-weight:700">ارقام به میلیون تومن</div>
+</div>
+{e3('money_with_wings',740,380,170,1.5,-12)}
+<div class="c" style="top:1370px"><span class="stamp" style="font-size:62px;animation:stampIn .4s 3300ms both">مقصر اصلی: قیمت!</span></div>
+<div class="c" style="top:1530px"><span class="strip y" style="font-size:40px;--r:1deg;{an('slideIn',4.2)}">واحد خرید 😅 &nbsp;|&nbsp; واحد تولید 😇</span></div>
 ''','CMA · Variance')
 S[3]=page(3,f'''
 <div class="c" style="top:150px"><span class="strip k" style="font-size:54px;--r:-2deg;{an('pop',0,.3)}">اسکرین‌شات بگیر</span></div>
