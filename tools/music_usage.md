@@ -5,4 +5,4 @@
 - 2026-12-08 | piano_loop_leberch.mp3 | 64s–88s | IFRS 15 stories
 - 2026-12-08 | cafe_lofi_zephira.mp3 | 4s–44s | CVP coffee reel
 - 2026-12-09 | inspirational_piano_zec53.mp3 | 0s–32s | variance stories
-- 2026-12-09 | melancholy_leberch.mp3 | 24.0s–56s | COSO stories (10 Dec)
+- 2026-12-09 | melancholy_leberch.mp3 | 24s–56s | COSO stories (10 Dec) v3 (+sfx)
