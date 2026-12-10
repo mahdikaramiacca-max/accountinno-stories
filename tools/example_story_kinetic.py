@@ -54,7 +54,7 @@ S2=wrap(f'''
 ''')
 (D/'s1.html').write_text(S1); (D/'s2.html').write_text(S2)
 import vrender
-vrender.render(str(D/'s1.html'),str(D/'s1.mp4'),8); vrender.render(str(D/'s2.html'),str(D/'s2.mp4'),8)
+0 and vrender.render(str(D/'s1.html'),str(D/'s1.mp4'),8); 0 and vrender.render(str(D/'s2.html'),str(D/'s2.mp4'),8)
 print('ok')
 S3=wrap(f'''
 <div class="t" style="top:330px;font-size:54px;color:#f3e3d3">ولی پارسال…</div>
@@ -75,5 +75,28 @@ S4=wrap(f'''
 ''')
 CSS2='<style>@keyframes strike{from{width:0}to{width:calc(100% + 20px)}}</style>'
 (D/'s3.html').write_text(CSS2+S3); (D/'s4.html').write_text(S4)
-vrender.render(str(D/'s3.html'),str(D/'s3.mp4'),8); vrender.render(str(D/'s4.html'),str(D/'s4.mp4'),8)
+0 and vrender.render(str(D/'s3.html'),str(D/'s3.mp4'),8); 0 and vrender.render(str(D/'s4.html'),str(D/'s4.mp4'),8)
 print('ok34')
+P=wrap(f'''
+<div class="t" style="top:330px;font-size:54px;color:#f3e3d3">مسئله چیه؟ 🤔</div>
+<div class="t" style="top:420px;font-size:44px;color:#f3e3d3">استارباکس سال ۲۰۲۵ فروخته:</div>
+<div class="t" style="top:480px;font-size:190px;direction:ltr">$<span data-from="0" data-to="37.2" data-start="200" data-dur="1300" data-dec="1"></span><span style="font-size:80px"> B</span></div>
+<div class="t" style="top:720px;font-size:46px;{A1(1.4,.4)}">یعنی <span class="y">۳۷٫۲ میلیارد دلار</span> 😳</div>
+<div class="t" style="top:880px;font-size:58px;{A1(2.4,.45)}"><span class="chip">ولی فروش زیاد = سود زیاد؟</span></div>
+<div class="t" style="top:1060px;font-size:40px;line-height:1.8;color:#f3e3d3;{A1(3.4,.4)}">هر فنجون که فروخته می‌شه،<br>اول باید <b class="r">هزینه‌ها</b> ازش کم بشه.<br>ببینیم از هر <b class="y">۵ دلار</b> چی می‌مونه 👇</div>
+<div class="t" style="top:1500px;font-size:24px;color:rgba(255,255,255,.6)">منبع: گزارش سالانه‌ی استارباکس، سال مالی منتهی به ۲۸ سپتامبر ۲۰۲۵</div>
+''')
+Q=wrap(f'''
+<div class="t" style="top:330px;font-size:54px;color:#f3e3d3">نتیجه‌گیری 📌</div>
+<div class="t" style="top:420px;font-size:58px;line-height:1.5"><span class="y">فروش بالا ≠ سود بالا</span></div>
+<div class="t" style="top:520px;font-size:38px;color:#f3e3d3;line-height:1.7">معیارش <b>حاشیه‌ی سود عملیاتی</b>ه:<br><span class="chip" style="background:#fff;font-size:40px">سود عملیاتی ÷ فروش</span></div>
+<div class="t g" style="top:700px;font-size:44px">استارباکس: <b style="font-size:64px">۷٫۹٪</b></div>
+<div style="position:absolute;left:80px;right:80px;top:830px;background:rgba(255,255,255,.1);border:4px solid rgba(255,255,255,.35);border-radius:30px;padding:26px 30px;text-align:center;color:#fff;{A1(1.2,.45)}">
+ <div style="font-size:40px;font-weight:900">🧠 کوییز</div>
+ <div style="font-size:36px;font-weight:800;line-height:1.7">یه کافه ماهی <b class="y">۱۰۰ میلیون</b> می‌فروشه<br>و <b class="r">۸۸ میلیون</b> هزینه‌ی عملیاتی داره.<br>حاشیه‌ی سود عملیاتیش چنده؟</div>
+ <div style="font-size:24px;color:rgba(255,255,255,.6);margin-top:6px">مثال فرضی</div></div>
+<div class="t" style="top:1470px;font-size:36px;color:rgba(255,255,255,.85);{A1(2.0,.4)}">جواب درست فردا 👀</div>
+''')
+(D/'p.html').write_text(P); (D/'q.html').write_text(Q)
+vrender.render(str(D/'p.html'),str(D/'p.mp4'),8); vrender.render(str(D/'q.html'),str(D/'q.mp4'),8)
+print('okPQ')
