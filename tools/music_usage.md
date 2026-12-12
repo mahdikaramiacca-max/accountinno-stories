@@ -8,3 +8,4 @@
 - 2026-12-09 | melancholy_leberch.mp3 | 24s–56s | COSO stories (10 Dec) v3 (+sfx)
 - 2026-12-10 | cafe_lofi_zephira.mp3 | 40s–72s | Starbucks sample (format test) (+sfx)
 - 2026-12-10 | cafe_lofi_zephira.mp3 | 10s–50s | Starbucks kinetic 5-part (11 Dec) (+sfx)
+- 2026-12-12 | corporate_kornev.mp3 | 80s–112s | IAS 36 kinetic (12 Dec) (+sfx)
