@@ -12,3 +12,4 @@
 - 2026-12-12 | hiphop_atlasaudio.mp3 | 2s–34s | ABC kinetic (13 Dec) (+sfx)
 - 2026-12-13 | suspense_subclair.mp3 | 0s–68s | DWS reel (under voice, ducked)
 - 2026-12-13 | cafe_lofi_zephira.mp3 | 50s–82s | EY guess series (14 Dec) (+sfx)
+- 2026-12-14 | suspense_subclair.mp3 | 100s–132s | VW IAS37 series (15 Dec) (+sfx)
