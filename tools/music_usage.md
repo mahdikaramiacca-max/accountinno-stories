@@ -16,3 +16,4 @@
 - 2026-12-16 | corporate_kornev.mp3 | 16s–48s | IFRS 18 tax ED news (16 Dec) (+sfx)
 - 2026-12-17 | hiphop_atlasaudio.mp3 | 64s–96s | Pleccative trend (17 Dec) (+sfx)
 - 2026-12-17 | cafe_lofi_zephira.mp3 | 20s–52s | Sales mix CMA (draft 17 Dec) (+sfx)
+- 2026-12-17 | inspirational_piano_zec53.mp3 | 0s–40s | ABB budgeting CMA (draft 18 Dec) (+sfx)
