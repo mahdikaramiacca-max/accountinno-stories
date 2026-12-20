@@ -18,3 +18,4 @@
 - 2026-12-17 | cafe_lofi_zephira.mp3 | 20s–52s | Sales mix CMA (draft 17 Dec) (+sfx)
 - 2026-12-17 | inspirational_piano_zec53.mp3 | 0s–40s | ABB budgeting CMA (draft 18 Dec) (+sfx)
 - 2026-12-17 | piano_loop_leberch.mp3 | 0s–40s | Make-or-buy CMA (draft 18 Dec) (+sfx)
+- 2026-12-20 | hiphop_atlasaudio.mp3 | 2s–42s | Shelf space limiting factor (draft 21 Dec) (+sfx)
