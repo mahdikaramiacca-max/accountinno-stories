@@ -19,3 +19,4 @@
 - 2026-12-17 | inspirational_piano_zec53.mp3 | 0s–40s | ABB budgeting CMA (draft 18 Dec) (+sfx)
 - 2026-12-17 | piano_loop_leberch.mp3 | 0s–40s | Make-or-buy CMA (draft 18 Dec) (+sfx)
 - 2026-12-20 | hiphop_atlasaudio.mp3 | 2s–42s | Shelf space limiting factor (draft 21 Dec) (+sfx)
+- 2026-12-20 | cafe_lofi_zephira.mp3 | 50s–97s | Pizza special-order reel (under voice, ducked)
