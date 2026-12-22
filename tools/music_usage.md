@@ -20,3 +20,4 @@
 - 2026-12-17 | piano_loop_leberch.mp3 | 0s–40s | Make-or-buy CMA (draft 18 Dec) (+sfx)
 - 2026-12-20 | hiphop_atlasaudio.mp3 | 2s–42s | Shelf space limiting factor (draft 21 Dec) (+sfx)
 - 2026-12-20 | cafe_lofi_zephira.mp3 | 50s–97s | Pizza special-order reel (under voice, ducked)
+- 2026-12-22 | suspense_subclair.mp3 | 60s–100s | Starbucks $1B closures real case (draft 23 Dec) (+sfx)
