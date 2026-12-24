@@ -24,3 +24,5 @@
 - 2026-12-24 | suspense_subclair.mp3 | 120s–170s | AI and accounting jobs (draft 24 Dec) (+sfx)
 - 2026-12-24 | suspense_subclair.mp3 | 120s–170s | AI and accounting jobs v2 (draft 24 Dec) (+sfx)
 - 2026-12-24 | drone_deep_hypnosis.mp3 | 40s–62s | Benford particle galaxy surprise (24 Dec) (+sfx)
+- 2026-12-24 | drone_deep_hypnosis.mp3 | 40s–62s | Benford galaxy v2 scary (24 Dec) (+sfx)
+- 2026-12-24 | drone_deep_hypnosis.mp3 | 40s–62s | Benford galaxy v3 joke (24 Dec) (+sfx)
