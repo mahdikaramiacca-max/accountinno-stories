@@ -28,3 +28,4 @@
 - 2026-12-24 | drone_deep_hypnosis.mp3 | 40s–62s | Benford galaxy v3 joke (24 Dec) (+sfx)
 - 2026-12-25 | apalonbeats melancholic | 8s–38s | WorldCom editorial-style story (draft) (+sfx)
 - 2026-12-25 | leberch melancholy | 40s–75s | WorldCom cinematic-style story (draft) (+sfx)
+- 2026-12-25 | leberch melancholy | 36s–83s | WorldCom cinematic with narration (draft, ducked) (+sfx)

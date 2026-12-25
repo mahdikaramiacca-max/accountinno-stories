@@ -33,30 +33,30 @@
 const $=i=>document.getElementById(i),cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),4),ei=x=>{x=cl(x);return x<.5?8*x**4:1-Math.pow(-2*x+2,4)/2};
 const back=x=>{x=cl(x)-1;return 1+2.2*x*x*x+1.2*x*x};
 const W=[];function words(id,txt,t0,st=.12,m=0){const e=$(id);e.innerHTML=txt.split('|').map(l=>l.split(' ').map(w=>`<span class="w1${w[0]=='*'?' r':''}">${w.replace('*','')}</span>`).join(' ')).join('<br>');[...e.querySelectorAll('.w1')].forEach((n,i)=>W.push([n,t0+i*st,m,i]))}
-const SC=[['s1',0,4.6],['s2',4.6,9],['s3',9,14],['s4',14,19.6],['s5',19.6,24],['s6',24,28.8],['s7',28.8,35]];
-words('a1','یه حسابرس،',-1);words('a2','شب‌ها',-1);words('a3','دنبال چی بود؟',.35,.16);
-words('b1','این دفترِ شرکت *وُرلدکام بود',6.6);
-words('c1','وُرلدکام برای خطوط تلفنِ|شرکت‌های دیگه پول می‌داد',9.3,.1);words('c2','هزینه',11,.1,1);words('c3','باید همون سال از سود کم می‌شد',12,.09);
-words('e1','ولی تو دفترها، نزدیک',16.2,.1);words('e2','۳٫۸ میلیارد',16.7,.18,1);words('e3','دلار هزینه شد *«دارایی»',17.6,.13);
-words('g0','نتیجه؟',19.75);words('g1','هزینه کمتر',20.1,.2);words('g2','سود الکی',21.1,.22,1);words('g3','و بازار چیزی نفهمید',22.2,.12);
-words('h1','رئیس حسابرسی داخلی، سینتیا کوپر،|با تیمش رد عددها رو گرفت',24.15,.09);words('h2','کل تقلب، بیشتر از',26);words('h3','۱۱',26.35,.1,1);words('h4','میلیارد دلار',26.8,.14);
-words("h5","شرکت خودش هم قبول کرد",27.4,.09);words('q0','تو بودی،',28.95);words('q1','چی‌کار می‌کردی؟',29.2,.16);words('o1','۱. تا تهش می‌رفتم',30.1,.07);words('o2','۲. شغلم رو نگه می‌داشتم',30.6,.07);words('q2','۱ یا ۲؟ همین‌جا ریپلای کن',31.4,.08);words('q3','جواب کوییز دیروز: ۱٬۲۰۰ سند غلط',32.2,.07);
+const SC=[['s1',0,4.9],['s2',4.9,8.3],['s3',8.3,14.75],['s4',14.75,21.85],['s5',21.85,29.5],['s6',29.5,39.35],['s7',39.35,47]];
+words('a1','سال ۲۰۰۲، یه حسابرس',-1);words('a2','شب‌ها',-1);words('a3','دنبال چی بود؟',2.3,.2);
+words('b1','دفترِ شرکت خودش، *وُرلدکام',6.2,.16);
+words('c1','وُرلدکام برای خطوط تلفنِ|شرکت‌های دیگه پول می‌داد',8.5,.32);words('c2','هزینه',13.2,.1,1);words('c3','باید همون سال از سود کم می‌شد',13.5,.06);
+words('e1','ولی تو دفترها، نزدیک',14.95,.36);words('e2','۳٫۸ میلیارد',16.75,.75,1);words('e3','دلار هزینه شد *«دارایی»',18.7,.55);
+words('g0','نتیجه؟',21.95);words('g1','هزینه کمتر',23.25,.4);words('g2','سود الکی',24.75,.4,1);words('g3','و بازار چیزی نفهمید',26.6,.32);
+words('h1','رئیس حسابرسی داخلی، سینتیا کوپر،|با تیمش رد عددها رو گرفت',29.7,.27);words('h2','کل تقلب، بیشتر از',34.2,.45);words('h3','۱۱',36.4,.1,1);words('h4','میلیارد دلار',37,.4);words('h5','شرکت خودش هم قبول کرد',37.9,.08);
+words('q0','تو بودی،',39.6,.2);words('q1','چی‌کار می‌کردی؟',40.35,.3);words('o1','۱. تا تهش می‌رفتم',41.6,.08);words('o2','۲. شغلم رو نگه می‌داشتم',42.3,.08);words('q2','۱ یا ۲؟ همین‌جا ریپلای کن',43.2,.08);words('q3','جواب کوییز دیروز: ۱٬۲۰۰ سند غلط',44.1,.07);
 $('q1').style.fontSize='128px';$('q1').style.top='440px';$('h1').style.fontSize='62px';
 window.R=t=>{for(const[i,a,b]of SC)$(i).style.visibility=t>=a&&t<b?'visible':'hidden';
  const cut=SC.find(s=>t>=s[1]&&t<s[2])||SC[6],u=t-cut[1],lite=cut[0]=='s5';
  $('fl').style.opacity=cut[1]&&u<.2?.55*(1-u/.2):0;
  $('foot').style.color=$('src').style.color=lite?'#3a332b':'#f4ecdc';$('vig').style.opacity=lite?.35:1;
- $('src').textContent=cut[0]=='s6'||cut[0]=='s7'?'پرونده‌ی واقعی · منابع: SEC، مجله‌ی TIME و ABC News':'پرونده‌ی واقعی · منبع: کمیسیون بورس آمریکا (SEC)، ژوئن ۲۰۰۲';
+ $('src').textContent=cut[0]=='s7'?'منابع: SEC، TIME و ABC News · گوینده: هوش مصنوعی':cut[0]=='s6'?'پرونده‌ی واقعی · منابع: SEC، مجله‌ی TIME و ABC News':'پرونده‌ی واقعی · منبع: کمیسیون بورس آمریکا (SEC)، ژوئن ۲۰۰۲';
  const n=Math.floor(t*12);$('grain').style.backgroundPosition=`${(n*137)%540}px ${(n*211)%960}px`;$('dust').style.transform=`translate(${Math.sin(t*.7)*18}px,${-t*9%40}px) scale(${n%2?1.05:-1.05},1.05)`;$('dust').style.opacity=lite?.0:.35;
  document.body.style.filter=`brightness(${1+.025*Math.sin(n*2.3)})`;
  for(const[e,s,m,i]of W){const p=eo((t-s)/.5);e.style.opacity=p;if(m){e.style.transform=`scale(${1+(1-p)*.9}) rotate(${(1-p)*-5}deg)`;e.style.filter=p<1?`blur(${(1-p)*22}px)`:'none'}else{e.style.transform=`translate(${(1-p)*(i%2?-50:50)}px,${(1-p)*30}px) rotate(${(1-p)*(i%2?9:-9)}deg)`;e.style.filter=p<1?`blur(${(1-p)*13}px)`:'none'}}
  {const u=t;$('d1').style.transform=`scale(${1.18-u*.028}) translateY(${-u*5}px)`;$('m1').style.cssText=`mix-blend-mode:screen;left:${-150+u*28}px;top:560px;width:1500px;opacity:.38`}
- {const u=t-4.6;$('w2').style.transform=$('w4').style.transform=`scale(${1.04+u*.012})`;const o=ei((u-1.45)/.5);$('yr').style.transform=`scale(${1.5-.5*eo(u/.5)}) translateY(${-o*300}px)`;$('yr').style.opacity=1-o;$('yb').style.transform=`translateY(${-o*300}px) scaleX(${ei((u-.45)/.6)})`;$('yb').style.opacity=1-o;
-  const q=u-1.6,dr=eo(q/.55);$('fr').style.opacity=q>0?1:0;$('fr').style.transform=`translateY(${-1500*(1-dr)}px) rotate(${q>0?9*Math.exp(-q*1.5)*Math.cos(q*5.2):0}deg)`;$('fr').style.filter='drop-shadow(0 46px 34px rgba(0,0,0,.75)) brightness(.86) saturate(.95)'}
- {const u=t-9;const a=eo(u/.7),b=eo((u-.35)/.7);$('p1').style.cssText=`left:${480+(1-a)*500-u*6}px;top:${590-u*9}px;transform:rotate(${9+(1-a)*25-u*.5}deg)`;$('p2').style.cssText=`left:${10-(1-b)*1100+u*10}px;top:${680-u*4}px;transform:rotate(${-7-(1-b)*18+u*.6}deg)`;
+ {const u=t-4.9;$('w2').style.transform=$('w4').style.transform=`scale(${1.04+u*.012})`;const o=1;$('yr').style.transform=`scale(${1.5-.5*eo(u/.5)}) translateY(${-o*300}px)`;$('yr').style.opacity=1-o;$('yb').style.transform=`translateY(${-o*300}px) scaleX(${ei((u-.45)/.6)})`;$('yb').style.opacity=1-o;
+  const q=u-.2,dr=eo(q/.55);$('fr').style.opacity=q>0?1:0;$('fr').style.transform=`translateY(${-1500*(1-dr)}px) rotate(${q>0?9*Math.exp(-q*1.5)*Math.cos(q*5.2):0}deg)`;$('fr').style.filter='drop-shadow(0 46px 34px rgba(0,0,0,.75)) brightness(.86) saturate(.95)'}
+ {const u=t-8.3;const a=eo(u/.7),b=eo((u-.35)/.7);$('p1').style.cssText=`left:${480+(1-a)*500-u*6}px;top:${590-u*9}px;transform:rotate(${9+(1-a)*25-u*.5}deg)`;$('p2').style.cssText=`left:${10-(1-b)*1100+u*10}px;top:${680-u*4}px;transform:rotate(${-7-(1-b)*18+u*.6}deg)`;
   $('m3').style.cssText=`left:${-260+u*34}px;top:930px;width:1650px;opacity:.8`;$('m4').style.cssText=`left:${100-u*30}px;top:160px;width:1300px;opacity:.5`}
- {const u=t-14;const z=1+.14*ei((u-.5)/1.6)+u*.012;$('w4').style.transform=`scale(${1.12+u*.02})`;$('w4').style.filter='blur(7px)';$('z4').style.transform=`scale(${z}) rotate(${-1.6+u*.35}deg) translateY(${-60*ei((u-1.4)/1)}px)`;$('f4').style.filter=`drop-shadow(0 50px 40px rgba(0,0,0,.8)) brightness(${.92-.32*ei((u-1.9)/.7)})`;const p=ei((u-.9)/.8);$('sc4').style.opacity=p;$('sc4').style.clipPath=`inset(-80px -80px -80px ${(1-p)*100}%)`}
- {const u=t-19.6,p=ei((u-1.1)/1.1);$('w5').style.transform=`scale(${1.02+u*.012})`;const A=$('ar'),L=760;A.style.cssText=`stroke:#e3221b;stroke-width:16;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:${L};stroke-dashoffset:${L*(1-p)};opacity:0`}
- {const u=t-24;$('m6').style.cssText=`left:${-300+u*30}px;top:700px;width:1700px;opacity:.3`}
- {const u=t-28.8;$('d7').style.transform=`scale(${1.08+u*.01})`}
+ {const u=t-14.75;const z=1+.14*ei((u-.5)/1.6)+u*.012;$('w4').style.transform=`scale(${1.12+u*.02})`;$('w4').style.filter='blur(7px)';$('z4').style.transform=`scale(${z}) rotate(${-1.6+u*.35}deg) translateY(${-60*ei((u-1.4)/1)}px)`;$('f4').style.filter=`drop-shadow(0 50px 40px rgba(0,0,0,.8)) brightness(${.92-.32*ei((u-1.9)/.7)})`;const p=ei((u-.9)/.8);$('sc4').style.opacity=p;$('sc4').style.clipPath=`inset(-80px -80px -80px ${(1-p)*100}%)`}
+ {const u=t-21.85,p=ei((u-1.1)/1.1);$('w5').style.transform=`scale(${1.02+u*.012})`;const A=$('ar'),L=760;A.style.cssText=`stroke:#e3221b;stroke-width:16;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:${L};stroke-dashoffset:${L*(1-p)};opacity:0`}
+ {const u=t-29.5;$('m6').style.cssText=`left:${-300+u*30}px;top:700px;width:1700px;opacity:.3`}
+ {const u=t-39.35;$('d7').style.transform=`scale(${1.08+u*.01})`}
 };R(0)</script></body></html>
