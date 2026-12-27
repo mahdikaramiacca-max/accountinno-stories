@@ -30,3 +30,4 @@
 - 2026-12-25 | leberch melancholy | 40s–75s | WorldCom cinematic-style story (draft) (+sfx)
 - 2026-12-25 | leberch melancholy | 36s–83s | WorldCom cinematic with narration (draft, ducked) (+sfx)
 - 2026-12-27 | drone_deep_hypnosis | 75s–107s | Tesco supplier rebates, 2 stories (draft) (+sfx)
+- 2026-12-27 | atlasaudio hip hop | 0s–35s | Tesco fast-mix style, 2 stories (draft) (+sfx)
