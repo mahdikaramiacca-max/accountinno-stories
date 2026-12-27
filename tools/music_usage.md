@@ -32,3 +32,4 @@
 - 2026-12-27 | drone_deep_hypnosis | 75s–107s | Tesco supplier rebates, 2 stories (draft) (+sfx)
 - 2026-12-27 | atlasaudio hip hop | 0s–35s | Tesco fast-mix style, 2 stories (draft) (+sfx)
 - 2026-12-27 | atlasaudio hip hop | 0s–36s | Altman Z-score, 2 stories (draft) (+sfx)
+- 2026-12-27 | atlasaudio hip hop | 0s–110s | Altman explained, 5 stories (draft) (+sfx)
