@@ -8,4 +8,4 @@ def go(v,o,d,st,ev,end,b0):
     f+='[m]'+''.join(f'[s{i}]' for i in range(len(ev)))+f'amix=inputs={len(ev)+1}:normalize=0:duration=first,loudnorm=I=-15:TP=-1.5,aresample=44100[a]'
     subprocess.run(c+['-filter_complex',f,'-map','0:v','-map','[a]','-c:v','libx264','-preset','medium','-b:v','7M','-maxrate','10M','-bufsize','14M','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',o],check=True)
 go('v1.mp4','altman_1.mp4',567/30,.12,[('stamp',4,.6),('stamp',4.75,.45),('stamp',5.5,.45),('stamp',6.25,.55),('whoosh',7.8,.4)]+[('pop',9+k*2,.6) for k in range(5)]+[('stamp',19,.5),('whoosh',21.3,.4),('pop',22.8,.35),('pop',23.3,.35),('pop',23.8,.35)],False,0)
-go('v2.mp4','altman_2.mp4',509/30,.12+567/30,[('stamp',29,.7),('whoosh',32.8,.4),('stamp',35.6,.4),('stamp',39,.6),('stamp',40.25,.45),('stamp',41,.5),('pop',44.3,.6),('pop',46,.6),('whoosh',48.8,.4),('stamp',50,.5)],True,29)
+go('v2.mp4','altman_2.mp4',508/30,.12+568/30,[('stamp',29,.7),('whoosh',32.8,.4),('stamp',35.6,.4),('stamp',39,.6),('stamp',40.25,.45),('stamp',41,.5),('pop',44.3,.6),('pop',46,.6),('whoosh',48.8,.4),('stamp',50,.5)],True,29)
