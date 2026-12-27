@@ -33,3 +33,4 @@
 - 2026-12-27 | atlasaudio hip hop | 0s–35s | Tesco fast-mix style, 2 stories (draft) (+sfx)
 - 2026-12-27 | atlasaudio hip hop | 0s–36s | Altman Z-score, 2 stories (draft) (+sfx)
 - 2026-12-27 | atlasaudio hip hop | 0s–110s | Altman explained, 5 stories (draft) (+sfx)
+- 2026-12-27 | corporate_kornev.mp3 | 14s–82s | Deferred tax reel (draft, under Mehdi's voice, ducked) (+sfx)
