@@ -34,3 +34,4 @@
 - 2026-12-27 | atlasaudio hip hop | 0s–36s | Altman Z-score, 2 stories (draft) (+sfx)
 - 2026-12-27 | atlasaudio hip hop | 0s–110s | Altman explained, 5 stories (draft) (+sfx)
 - 2026-12-27 | corporate_kornev.mp3 | 14s–82s | Deferred tax reel (draft, under Mehdi's voice, ducked) (+sfx)
+- 2026-12-29 | cafe_lofi_zephira.mp3 | 4s–65s | Price endings in 9, 3 stories (draft) (+sfx)
