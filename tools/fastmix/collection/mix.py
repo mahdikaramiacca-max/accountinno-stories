@@ -1,6 +1,6 @@
 import json,subprocess,glob
-F=json.load(open('fx.json')); S='/home/claude/accountinno-stories/tools/sfx/'; M=glob.glob('/mnt/user-data/uploads/e9bc8ce9*.mp3')[0]; P=F['st']; OFF=175
-EV=[('whoosh',s[1],.3) for s in F['sc'] if s[1] not in P]+[('stamp' if k=='tick' else 'pop',s,.4) for i,s,k in F['fx'] if k in('tick','pop') or i[0] in 'bdg']
+F=json.load(open('fx.json')); S='/home/claude/accountinno-stories/tools/sfx/'; M=glob.glob('/mnt/user-data/uploads/e9bc8ce9*.mp3')[0]; P=F['st']; OFF=150
+EV=[('whoosh',s[1],.3) for s in F['sc'] if s[1] not in P]+[('stamp' if k=='tick' else 'pop',s,.4) for i,s,k in F['fx'] if k in('tick','pop') or i[0] in 'bdgjk']
 for k in (1,2,3):
     a,z=P[k-1],P[k]; d=z-a; ev=[e for e in EV if a<=e[1]<z]
     c=['ffmpeg','-loglevel','error','-y','-ss',str(a),'-t',str(d),'-i','v.mp4','-ss',str(OFF+a),'-t',str(d),'-i',M]
