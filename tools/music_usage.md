@@ -36,3 +36,4 @@
 - 2026-12-27 | corporate_kornev.mp3 | 14s–82s | Deferred tax reel (draft, under Mehdi's voice, ducked) (+sfx)
 - 2026-12-29 | cafe_lofi_zephira.mp3 | 4s–65s | Price endings in 9, 3 stories (draft) (+sfx)
 - 2026-12-31 | suspense_subclair.mp3 | 150s–228s | Sales vs collection period, 3 stories (draft) (+sfx)
+- 2026-12-31 | atlasaudio hip hop + drone | 38s–90s | Mehdi and AI banter chat, 2 stories (draft) (+sfx)
